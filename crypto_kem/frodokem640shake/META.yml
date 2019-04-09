@@ -7,18 +7,18 @@ length-shared-secret: 16
 testvectors-sha256: 8f922de02d41005fcc3c4164b2ab74c4c7b588ed69e34e22607d1ae4ab13d2c5
 principal-submitter: Douglas Stebila, University of Waterloo
 auxiliary-submitters:
-  - Erdem Alkim
-  - Joppe W. Bos, NXP Semiconductors
-  - Léo Ducas, CWI
-  - Patrick Longa, Microsoft Research
-  - Ilya Mironov, Google
-  - Michael Naehrig, Microsoft Research
-  - Valeria Nikolaenko
-  - Chris Peikert, University of Michigan
-  - Ananth Raghunathan, Google
-  - Karen Easterbrook, Microsoft Research
-  - Brian LaMacchia, Microsoft Research
+- Erdem Alkim
+- Joppe W. Bos, NXP Semiconductors
+- Léo Ducas, CWI
+- Patrick Longa, Microsoft Research
+- Ilya Mironov, Google
+- Michael Naehrig, Microsoft Research
+- Valeria Nikolaenko
+- Chris Peikert, University of Michigan
+- Ananth Raghunathan, Google
+- Karen Easterbrook, Microsoft Research
+- Brian LaMacchia, Microsoft Research
 implementations:
-    - name: clean
-      version: https://github.com/Microsoft/PQCrypto-LWEKE/commit/437e228fca580a82435cab09f30ae14b03183119
-      length-secret-key: 19888
+- name: clean
+  version: https://github.com/Microsoft/PQCrypto-LWEKE/commit/437e228fca580a82435cab09f30ae14b03183119
+  length-secret-key: 19888
