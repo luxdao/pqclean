@@ -4,9 +4,6 @@
 #include <assert.h>
 #include <string.h>
 
-#define ROTBYTE(a)   ( ((a) << 8) | ((a) >> (DIGIT_SIZE_b - 8)) )
-#define ROTUPC(a)   ( ((a) >> 8) | ((a) << (DIGIT_SIZE_b - 8)) )
-
 unsigned int thresholds[2] = {B0, (DV * M) / 2 + 1};
 
 int PQCLEAN_LEDAKEMLT12_CLEAN_bf_decoding(DIGIT err[],

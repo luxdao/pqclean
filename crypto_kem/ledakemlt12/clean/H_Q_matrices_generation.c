@@ -7,9 +7,7 @@ void PQCLEAN_LEDAKEMLT12_CLEAN_generateHPosOnes_HtrPosOnes(
     AES_XOF_struct *keys_expander) {
     for (int i = 0; i < N0; i++) {
         /* Generate a random block of Htr */
-        PQCLEAN_LEDAKEMLT12_CLEAN_rand_circulant_sparse_block(&HtrPosOnes[i][0],
-                DV,
-                keys_expander);
+        PQCLEAN_LEDAKEMLT12_CLEAN_rand_circulant_sparse_block(&HtrPosOnes[i][0], DV, keys_expander);
     }
     for (int i = 0; i < N0; i++) {
         /* Obtain directly the sparse representation of the block of H */
