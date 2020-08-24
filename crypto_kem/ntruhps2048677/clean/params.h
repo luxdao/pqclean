@@ -5,6 +5,7 @@
 #define NTRU_N 677
 #define NTRU_LOGQ 11
 
+
 /* Do not modify below this line */
 
 #define PAD32(X) ((((X) + 31)/32)*32)
