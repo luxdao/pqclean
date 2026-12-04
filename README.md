@@ -4,7 +4,7 @@
 
 # PQClean
 
-[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/pqclean&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/pqclean&ref=main&action=edit)
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/pqclean&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/pqclean&ref=main&action=edit)
 
 > [!WARNING]
 > **Deprecation Notice:** [PQClean is no longer under active maintenance and we plan to archive it as read-only in July 2026](https://github.com/PQClean/PQClean/issues/604).

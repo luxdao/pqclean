@@ -26,4 +26,4 @@ removals.
 
 ## Maintainer
 
-luxfi crypto team. Contact via the `luxfi/crypto` repo.
+luxfi crypto team. Contact via the `lux.network/crypto` repo.
